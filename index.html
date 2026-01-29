@@ -3,59 +3,110 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LightPath Co. | Faith-Inspired Living</title>
+<title>LightPath Co. | Walk in the Light</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
 <style>
+:root {
+  --blue: #87ceeb;
+  --gold: #f5c542;
+  --dark: #222;
+  --light: #f7fbff;
+}
+
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f4f8fb;
+  font-family: 'Poppins', sans-serif;
+  background: var(--light);
   color: #333;
 }
+
 header {
-  background: linear-gradient(135deg, #87ceeb, #f5c542);
-  padding: 30px;
+  background: linear-gradient(135deg, var(--blue), var(--gold));
+  padding: 70px 20px;
   text-align: center;
   color: white;
 }
+
 header h1 {
-  margin: 0;
-  font-size: 2.5em;
+  font-size: 3em;
+  margin-bottom: 10px;
 }
-section {
-  padding: 40px 20px;
-  max-width: 1100px;
+
+header p {
+  font-size: 1.2em;
+  max-width: 600px;
   margin: auto;
 }
+
+section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 20px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.2em;
+  margin-bottom: 40px;
+}
+
 .products {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
 }
+
 .product {
   background: white;
-  border-radius: 12px;
+  border-radius: 18px;
   padding: 20px;
   text-align: center;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
 }
+
+.product:hover {
+  transform: translateY(-6px);
+}
+
 .product img {
   width: 100%;
-  border-radius: 10px;
+  border-radius: 14px;
 }
+
+.product h3 {
+  margin: 15px 0 8px;
+}
+
+.product p {
+  font-size: 0.95em;
+  color: #666;
+}
+
 .product button {
-  background: #f5c542;
+  margin-top: 12px;
+  background: var(--gold);
   border: none;
-  padding: 10px 18px;
-  border-radius: 8px;
-  font-weight: bold;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
 }
+
+.about {
+  background: white;
+  border-radius: 20px;
+  padding: 50px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
 footer {
-  background: #222;
+  background: var(--dark);
   color: white;
   text-align: center;
-  padding: 20px;
-  margin-top: 50px;
+  padding: 30px 20px;
 }
 </style>
 </head>
@@ -64,47 +115,60 @@ footer {
 
 <header>
   <h1>LightPath Co.</h1>
-  <p>Faith • Hope • Purpose</p>
+  <p>Helping you walk in faith, hope, and purpose — every single day.</p>
 </header>
 
 <section>
   <h2>Our Mission</h2>
-  <p>
-    LightPath Co. is a Christian-based brand designed to inspire faith and
-    positivity through everyday products.
-  </p>
+  <div class="about">
+    <p>
+      LightPath Co. is a Christian-based lifestyle brand created to inspire
+      believers of all ages. Every product is designed to encourage faith,
+      spread positivity, and remind you that you are never walking alone.
+    </p>
+  </div>
 </section>
 
 <section>
-  <h2>Shop Best Sellers</h2>
+  <h2>Best Sellers</h2>
   <div class="products">
 
     <div class="product">
       <img src="https://via.placeholder.com/300?text=Cross+Necklace">
       <h3>Cross Necklace</h3>
-      <p>Carry your faith everywhere.</p>
-      <button>Add to Cart</button>
+      <p>A daily reminder of His love.</p>
+      <button>Coming Soon</button>
     </div>
 
     <div class="product">
       <img src="https://via.placeholder.com/300?text=Faith+Hoodie">
       <h3>Faith Hoodie</h3>
-      <p>Let your light shine.</p>
-      <button>Add to Cart</button>
+      <p>Comfort that speaks truth.</p>
+      <button>Coming Soon</button>
     </div>
 
     <div class="product">
       <img src="https://via.placeholder.com/300?text=Prayer+Journal">
       <h3>Prayer Journal</h3>
       <p>Grow deeper in your walk.</p>
-      <button>Add to Cart</button>
+      <button>Coming Soon</button>
     </div>
 
   </div>
 </section>
 
+<section>
+  <h2>Verse of the Day</h2>
+  <div class="about">
+    <p>
+      “Your word is a lamp for my feet, a light on my path.”  
+      <br><strong>— Psalm 119:105</strong>
+    </p>
+  </div>
+</section>
+
 <footer>
-  <p>© 2026 LightPath Co. | Built on Faith</p>
+  <p>© 2026 LightPath Co. | Walk in the Light ✝️</p>
 </footer>
 
 </body>
